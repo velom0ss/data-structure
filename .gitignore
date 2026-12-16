@@ -1,0 +1,13 @@
+# === C 编译产物 ===
+*.exe
+*.o
+*.obj
+*.out
+a.out
+
+# === VS Code 个人配置 ===
+.vscode/
+
+# === 系统垃圾文件 ===
+.DS_Store
+Thumbs.db
